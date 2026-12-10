@@ -38,23 +38,22 @@ Hi! I'm **TJ**. I am a student who loves to play games and is always fascinated 
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was interesting and complicated to do. I already know that programming is quite challenging to learn and master, but I won't let that stop me from trying to learn it. 
+Now, programming for me is still interesting and complicated, however I have come to appreciate it more and realized how much it challenges me to think critically. There are times where it can be frustrating whenever I struggle to fix errors in my code, but its really satisfying when everything works out in the end.
 
 ### The program I'm proudest of
-...
+The program I'm proudest of is the School coop item program. It was in that program when I realized how much I've learned to code java, and knowing that I've grown that much since the beginning of this subject, it brings a warm feeling in my heart and a huge sense of accomplishment. I was proud of myself that I was able to create this program successfully, initially I thought this program would be hard to do, but once I was working on it I realized that it was easier than I thought it'd be.
 
 ### The program that almost made me give up
-...
+The program that almost made me give up was canteen meal order. I was stuck in an error for 1 hour because my output was always wrong for a reason I didn't know how to fix at the time. Looking back, it really made me realize how much I've grown. The reason for the error was because one of the cases' was missing a break; which I didn't realize despite looking at the code again multiple times. That experience made me realize how much one missing line of code can greatly affect a program, it also taught me to be neat with how my code looks so its easy to read for the human eyes, and I should always thoroughly and properly check every single line of code in situations like these. 
 
 ---
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
+- **What I learned:** I learned all the basic necessities of every java program in this topic, everything I learned in this topic was used for every program I made. For me this topic was the most important out of all the topics as I believe this is the foundation of every java program that I made. 
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](01-Java-Basics)
 
