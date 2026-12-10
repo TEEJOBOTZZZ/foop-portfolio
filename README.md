@@ -54,27 +54,27 @@ The program that almost made me give up was canteen meal order. I was stuck in a
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned all the basic necessities of every java program in this topic, everything I learned in this topic was used for every program I made. For me this topic was the most important out of all the topics as I believe this is the foundation of every java program that I made. 
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What was hard, and what helped:** The activity that was hard for me was user input as it was the first time for me to use scanner. Although it wasn't really that complicated and I eventually figured it out quickly, but it really helped me when I asked my teacher for help, which what you should do so you can fully understand what you are writing in your code. 
+- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/ca5e118039ae25f26b56dcab10fe1c826186458d/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Samal.java](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** In this topic I learned how to use switch cases, if statements and loops which were the most fun lessons for me to learn.
+- **What was hard, and what helped:** The hardest thing for me to learn was loops as it took me while to figure it out. The savings goal activity was the hardest loop-related activity for me but it also significantly helped me learn how to use loop.
+- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/ca5e118039ae25f26b56dcab10fe1c826186458d/02-Control-Structures/E-Wallet%20Program/Wallat.java](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** In this topic I learned how to use methods and arrays which was pretty difficult, but i eventually got the gist of it. 
+- **What was hard, and what helped:** The hardest part for me to learn was arrays as it was pretty complicated for me, but the hands on activity really helped me understand it more on how it works and how to use it.
+- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/ca5e118039ae25f26b56dcab10fe1c826186458d/03-Methods-and-Arrays/Hands-On%20Activity/Hands.java](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** In this topic I learned what classes and objects are and how they are used. I learned how classes are served as blueprints for objects.
+- **What was hard, and what helped:** What I found difficult was understanding how classes and objects work together and how to use them properly, but the school coop item activity gave me a clear insight on how they work.
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** In this topic I learned what inheritance is in java and how to allow one class to inherit attributes and methods from another class. 
+- **What was hard, and what helped:** I found it pretty complicated how parent and child classes worked together at first. But while working on the school coop item and following the instructions, I slowly understood the concept of what they do.
 - **My best program here:** [link to the file](05-Inheritance)
 
 ---
