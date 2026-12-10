@@ -59,21 +59,21 @@ The program that almost made me give up was canteen meal order. I was stuck in a
 
 ### Topic 2: Control Structures
 - **What I learned:** In this topic I learned how to use switch cases, if statements and loops which were the most fun lessons for me to learn.
-- **What was hard, and what helped:** The hardest thing for me to learn was loops as it took me while to figure it out. The savings goal activity was the hardest loop-related activity for me but it also significantly helped me learn how to use loop.
+- **What was hard, and what helped:** The hardest thing for me to learn was loops as it took me while to figure it out. The savings goal activity was the hardest loop-related activity for me but it also significantly helped me learn how to use and udnerstand loop.
 - **My best program here:** E-Wallet Program [link to the file](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** In this topic I learned how to use methods and arrays which was pretty difficult, but i eventually got the gist of it. 
-- **What was hard, and what helped:** The hardest part for me to learn was arrays as it was pretty complicated for me, but the hands on activity really helped me understand it more on how it works and how to use it.
+- **What was hard, and what helped:** The hardest part for me to learn was arrays as it was a pretty complicated concept for me, but doing the hands on activity really helped me understand it more on how the concept works and how to use it. As of now thought I can admit that arrays are still pretty unfamiliar for me, but I will continue working to understand it.
 - **My best program here:** Grade Classificiation [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** In this topic I learned what classes and objects are and how they are used. I learned how classes are served as blueprints for objects.
-- **What was hard, and what helped:** What I found difficult was understanding how classes and objects work together and how to use them properly, but the school coop item activity gave me a clear insight on how they work.
+- **What was hard, and what helped:** What I found difficult was understanding how classes and objects work together and how to use them properly, but while working on the school coop item activity gave me a clear insight on how they work.
 - **My best program here:** School Coop Item [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** In this topic I learned what inheritance is in java and how to allow one class to inherit attributes and methods from another class. 
+- **What I learned:** In this topic I learned what inheritance is in java and how to allow one class to inherit attributes and methods from another class. I learned that using extend I can make a parent child class where a child class inherits attributse from the parent class.
 - **What was hard, and what helped:** I found it pretty complicated how parent and child classes worked together at first. But while working on the school coop item and following the instructions, every step I took I slowly understood the concept of what they do.
 - **My best program here:** School Coop Item (Inheritance) [link to the file](05-Inheritance)
 
