@@ -55,7 +55,7 @@ The program that almost made me give up was canteen meal order. I was stuck in a
 ### Topic 1: Java Basics
 - **What I learned:** I learned all the basic necessities of every java program in this topic, everything I learned in this topic was used for every program I made. For me this topic was the most important out of all the topics as I believe this is the foundation of every java program that I made. 
 - **What was hard, and what helped:** The activity that was hard for me was user input as it was the first time for me to use scanner. Although it wasn't really that complicated and I eventually figured it out quickly, but it really helped me when I asked my teacher for help, which what you should do so you can fully understand what you are writing in your code. 
-- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/ca5e118039ae25f26b56dcab10fe1c826186458d/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Samal.java](01-Java-Basics)
+- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/f223e7a55b1f00a7e71d4ec29c39c49bd5a01fda/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Samal.java](01-Java-Basics)
 
 ### Topic 2: Control Structures
 - **What I learned:** In this topic I learned how to use switch cases, if statements and loops which were the most fun lessons for me to learn.
