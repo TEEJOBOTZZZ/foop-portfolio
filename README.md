@@ -55,17 +55,17 @@ The program that almost made me give up was canteen meal order. I was stuck in a
 ### Topic 1: Java Basics
 - **What I learned:** I learned all the basic necessities of every java program in this topic, everything I learned in this topic was used for every program I made. For me this topic was the most important out of all the topics as I believe this is the foundation of every java program that I made. 
 - **What was hard, and what helped:** The activity that was hard for me was user input as it was the first time for me to use scanner. Although it wasn't really that complicated and I eventually figured it out quickly, but it really helped me when I asked my teacher for help, which what you should do so you can fully understand what you are writing in your code. 
-- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/f223e7a55b1f00a7e71d4ec29c39c49bd5a01fda/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Samal.java](01-Java-Basics)
+- **My best program here:** [link to the file](01-Java-Basics)
 
 ### Topic 2: Control Structures
 - **What I learned:** In this topic I learned how to use switch cases, if statements and loops which were the most fun lessons for me to learn.
 - **What was hard, and what helped:** The hardest thing for me to learn was loops as it took me while to figure it out. The savings goal activity was the hardest loop-related activity for me but it also significantly helped me learn how to use loop.
-- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/ca5e118039ae25f26b56dcab10fe1c826186458d/02-Control-Structures/E-Wallet%20Program/Wallat.java](02-Control-Structures)
+- **My best program here:** [link to the file](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** In this topic I learned how to use methods and arrays which was pretty difficult, but i eventually got the gist of it. 
 - **What was hard, and what helped:** The hardest part for me to learn was arrays as it was pretty complicated for me, but the hands on activity really helped me understand it more on how it works and how to use it.
-- **My best program here:** [https://github.com/TEEJOBOTZZZ/foop-portfolio/blob/ca5e118039ae25f26b56dcab10fe1c826186458d/03-Methods-and-Arrays/Hands-On%20Activity/Hands.java](03-Methods-and-Arrays)
+- **My best program here:** [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** In this topic I learned what classes and objects are and how they are used. I learned how classes are served as blueprints for objects.
@@ -82,10 +82,7 @@ The program that almost made me give up was canteen meal order. I was stuck in a
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+Yes, Pre-CS has helped me choose my college course, I am more certain that I want to pursue Computer Science. Throughout the subject, I have realized that this is want I want to do because I want to create programs that I am proud of. Although there are times when it can be challenging but I find it fulfilling whenever I understand a concept and successfully apply it to my programs. However, I also understand that my interests and plans may change in the future, which is why I consider Accountancy as a backup option. But as of now this is what I want to pursue in life. 
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+My advice is to always be patient with yourself, learning how to code programs takes time to learn so you shouldn't be afraid to make mistakes. Do not ever be discouraged with every failed attempt you encounter, just always remember that programming takes time and always appreciate every bit of progress you make because it all matters. Practice and experience is the key to learn, so always do the activities given to you by your teacher as they serve as your practices to code. Don't forget to not always be afraid to ask for help either, especially when you're struggling. At the end of the day try to enjoy your journey and be proud of your growth. 
